@@ -13,3 +13,14 @@
 .footer-inner .brand-logo{filter:url(#growthmesh-on-dark)}
 @media(max-width:650px){.brand-crop{width:190px}.footer-inner .brand-crop{width:190px}}
 @media(max-width:340px){.brand-crop{width:160px}}
+
+.email-options{margin:12px 0 2px;padding:14px;border:1px solid #526e89;border-radius:8px;background:#13263b}
+.email-options[hidden],.email-options textarea[hidden]{display:none!important}
+.email-options-title{margin:0 0 5px;font-size:14px;font-weight:700;color:#f5f8fc}
+.email-options-note{margin:5px 0 8px;font-size:12px;line-height:1.5;color:#b9cbdd}
+.email-options-note:empty{display:none}
+.email-options-links{display:flex;gap:8px;flex-wrap:wrap}
+.email-options-links a,.email-options-links button{display:inline-flex;align-items:center;justify-content:center;padding:9px 11px;min-height:36px;border:1px solid #5b7895;border-radius:6px;color:#eef6ff;background:transparent;font-size:12px;font-weight:600;text-decoration:none;cursor:pointer}
+.email-options-links a:hover,.email-options-links button:hover{background:#264c76}
+.email-options-links a:focus-visible,.email-options-links button:focus-visible{outline:2px solid #8fcaff;outline-offset:2px}
+.email-options textarea{margin-top:10px;width:100%;font-size:12px}
